@@ -1,0 +1,17 @@
+{
+  "name": "MFS Fee Calculator",
+  "short_name": "MFS Fee",
+  "description": "Fast, ad-free MFS fee calculator for bKash, Nagad, Rocket & Upay — Cash Out, Send Money, Bank Transfer & NPSB.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#efece6",
+  "theme_color": "#efece6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
